@@ -1,0 +1,66 @@
+# ==================================================
+# Core Backend Framework
+# ==================================================
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+pydantic==2.6.1
+pydantic-settings==2.1.0
+
+# ==================================================
+# External API Integrations
+# ==================================================
+# JIRA REST API
+requests==2.31.0
+
+# Azure OpenAI (PRIMARY LLM Provider)
+openai==1.12.0
+azure-identity==1.15.0
+
+# Future LLM Providers
+# groq==0.4.2
+
+# ==================================================
+# Database & Storage
+# ==================================================
+# SQLite with async support
+aiosqlite==0.19.0
+sqlalchemy==2.0.27
+
+# ==================================================
+# Security & Encryption
+# ==================================================
+python-dotenv==1.0.1
+cryptography==42.0.2
+python-multipart==0.0.9
+
+# ==================================================
+# PDF Processing
+# ==================================================
+pypdf2==3.0.1
+pdfplumber==0.10.3
+
+# ==================================================
+# Utilities
+# ==================================================
+# Date/time handling
+python-dateutil==2.8.2
+
+# HTTP client improvements
+httpx==0.26.0
+
+# Retry logic with backoff
+tenacity==8.2.3
+
+# ==================================================
+# Development Tools (Optional)
+# ==================================================
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.4
+
+# Code quality
+black==24.2.0
+ruff==0.2.1
+
+# Type checking
+mypy==1.8.0
